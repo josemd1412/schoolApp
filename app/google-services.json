@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "891564511637",
+    "firebase_url": "https://uei-dbapp-default-rtdb.firebaseio.com",
+    "project_id": "uei-dbapp",
+    "storage_bucket": "uei-dbapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:891564511637:android:d1b219541eb1dadc53a69c",
+        "android_client_info": {
+          "package_name": "com.mypackage.uei_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvG3-NW1k2ok6aS97F2JQqysfBhPvg7KA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
